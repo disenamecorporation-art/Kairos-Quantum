@@ -1,0 +1,6 @@
+{
+  "name": "Kairos Quantum",
+  "description": "Portal sagrado y cuántico de alineación, neutralidad y abundancia divina. Combina Cábala (Kabbalah), Método Yuen y Armonía Cuántica para disolver bloqueos e impulsar tu éxito inmediato.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
